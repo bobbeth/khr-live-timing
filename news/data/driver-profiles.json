@@ -475,18 +475,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90476121,
-        "session_number": 5,
-        "session_name": "B-MAIN",
+        "session_number": 7,
+        "session_name": "FEATURE",
         "series_key": "bomber_stocks",
         "car_number": "20",
         "team_name": null,
         "multicar_team_name": "DWR - Dirt Warrior Racing",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-11-30T01:07:05.895Z",
+        "observed_at": "2026-11-30T01:37:00.060Z",
         "snapshot_sha256": [
-          "01c79b4b371044a372280a726008e9f3be315d44d418444c937b4279d3a3b3dc",
-          "d5c96a8f297e848ffc1d4859af76983b733610f575c34319878ca87a9849a41c"
+          "9822b286b2567994a54c345a5e655f7cacbebf92b273f24ef0b562aace19c024",
+          "4344e83ab11ffbd0d1ade3fddac132b4bab9fc7f477e551f240e853ea11383d6"
         ]
       },
       "display_name": "Chad  Puterbaugh"
@@ -839,18 +839,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90476121,
-        "session_number": 5,
-        "session_name": "B-MAIN",
+        "session_number": 7,
+        "session_name": "FEATURE",
         "series_key": "bomber_stocks",
         "car_number": "79",
         "team_name": null,
         "multicar_team_name": "None",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-11-30T01:07:05.895Z",
+        "observed_at": "2026-11-30T01:37:00.060Z",
         "snapshot_sha256": [
-          "01c79b4b371044a372280a726008e9f3be315d44d418444c937b4279d3a3b3dc",
-          "d5c96a8f297e848ffc1d4859af76983b733610f575c34319878ca87a9849a41c"
+          "9822b286b2567994a54c345a5e655f7cacbebf92b273f24ef0b562aace19c024",
+          "4344e83ab11ffbd0d1ade3fddac132b4bab9fc7f477e551f240e853ea11383d6"
         ]
       },
       "display_name": "Tina Davis"
