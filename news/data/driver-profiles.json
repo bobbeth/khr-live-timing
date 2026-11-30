@@ -104,18 +104,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90478345,
-        "session_number": 7,
-        "session_name": "CONSOLATION",
+        "session_number": 9,
+        "session_name": "FEATURE",
         "series_key": "cushion_kings",
         "car_number": "8",
         "team_name": null,
         "multicar_team_name": "YotaOutlawz",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-11-30T02:27:16.976Z",
+        "observed_at": "2026-11-30T02:40:52.384Z",
         "snapshot_sha256": [
-          "9f804ce0589416867ad0f6975ccc5b88f9e7c0f149b555058b917dd7a51c316a",
-          "bf3172e2246e60d7e6b7023c7461bbc7ec406b4641b2385ec0ae6bc7d010998e"
+          "5ec86b584aaa14ddc62af92ee75708d760c1723b0a3ebf7f9ee361adad471f1d",
+          "f6991a4c62378742ee7334b196b26719778c4de882945510768684cadf72a075"
         ]
       },
       "display_name": "Brent  Vanderwood"
@@ -188,18 +188,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90478345,
-        "session_number": 7,
-        "session_name": "CONSOLATION",
+        "session_number": 9,
+        "session_name": "FEATURE",
         "series_key": "cushion_kings",
         "car_number": "69",
         "team_name": null,
         "multicar_team_name": "Bottom Feeder Speed Co",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-11-30T02:27:16.976Z",
+        "observed_at": "2026-11-30T02:40:52.384Z",
         "snapshot_sha256": [
-          "9f804ce0589416867ad0f6975ccc5b88f9e7c0f149b555058b917dd7a51c316a",
-          "bf3172e2246e60d7e6b7023c7461bbc7ec406b4641b2385ec0ae6bc7d010998e"
+          "5ec86b584aaa14ddc62af92ee75708d760c1723b0a3ebf7f9ee361adad471f1d",
+          "f6991a4c62378742ee7334b196b26719778c4de882945510768684cadf72a075"
         ]
       },
       "display_name": "Mikey Mixter"
@@ -279,18 +279,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90478345,
-        "session_number": 7,
-        "session_name": "CONSOLATION",
+        "session_number": 9,
+        "session_name": "FEATURE",
         "series_key": "cushion_kings",
         "car_number": "92",
         "team_name": null,
         "multicar_team_name": "None",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-11-30T02:27:16.976Z",
+        "observed_at": "2026-11-30T02:40:52.384Z",
         "snapshot_sha256": [
-          "9f804ce0589416867ad0f6975ccc5b88f9e7c0f149b555058b917dd7a51c316a",
-          "bf3172e2246e60d7e6b7023c7461bbc7ec406b4641b2385ec0ae6bc7d010998e"
+          "5ec86b584aaa14ddc62af92ee75708d760c1723b0a3ebf7f9ee361adad471f1d",
+          "f6991a4c62378742ee7334b196b26719778c4de882945510768684cadf72a075"
         ]
       },
       "display_name": "Wayne Bridges"
@@ -325,18 +325,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90478345,
-        "session_number": 7,
-        "session_name": "CONSOLATION",
+        "session_number": 9,
+        "session_name": "FEATURE",
         "series_key": "cushion_kings",
         "car_number": "091",
         "team_name": null,
         "multicar_team_name": "None",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-11-30T02:27:16.976Z",
+        "observed_at": "2026-11-30T02:40:52.384Z",
         "snapshot_sha256": [
-          "9f804ce0589416867ad0f6975ccc5b88f9e7c0f149b555058b917dd7a51c316a",
-          "bf3172e2246e60d7e6b7023c7461bbc7ec406b4641b2385ec0ae6bc7d010998e"
+          "5ec86b584aaa14ddc62af92ee75708d760c1723b0a3ebf7f9ee361adad471f1d",
+          "f6991a4c62378742ee7334b196b26719778c4de882945510768684cadf72a075"
         ]
       },
       "display_name": "Mathew Land"
@@ -391,18 +391,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90478345,
-        "session_number": 0,
-        "session_name": "PRACTICE",
+        "session_number": 9,
+        "session_name": "FEATURE",
         "series_key": "cushion_kings",
         "car_number": "99",
         "team_name": "Mike Maddog Davis",
         "multicar_team_name": "Mo Diggin Mafia",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-11-30T01:54:55.066Z",
+        "observed_at": "2026-11-30T02:40:52.384Z",
         "snapshot_sha256": [
-          "9c4a54634db771720635854368287a308c39e6e90b80904e92dc54b57a3346d8",
-          "c3be7efc15e130b273adc95d9bd915b3f35bb1d07ab5b4d69c3d4424eed1d6dc"
+          "5ec86b584aaa14ddc62af92ee75708d760c1723b0a3ebf7f9ee361adad471f1d",
+          "f6991a4c62378742ee7334b196b26719778c4de882945510768684cadf72a075"
         ]
       },
       "display_name": "Mike Maddog Davis"
@@ -433,18 +433,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90478345,
-        "session_number": 0,
-        "session_name": "PRACTICE",
+        "session_number": 9,
+        "session_name": "FEATURE",
         "series_key": "cushion_kings",
         "car_number": "42",
         "team_name": "Josh Roberts3",
         "multicar_team_name": "Roberts Racing",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-11-30T02:00:58.939Z",
+        "observed_at": "2026-11-30T02:40:52.384Z",
         "snapshot_sha256": [
-          "2e777522a06eb8c87e5286cda6da07da11ea82ec2fe0091998ce223454d1b75f",
-          "f093ddcb188609589f4a84a09ae91d8edaf0ae921da9b290cd70be9b6491bf2e"
+          "5ec86b584aaa14ddc62af92ee75708d760c1723b0a3ebf7f9ee361adad471f1d",
+          "f6991a4c62378742ee7334b196b26719778c4de882945510768684cadf72a075"
         ]
       },
       "display_name": "Josh Roberts"
@@ -517,18 +517,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90478345,
-        "session_number": 7,
-        "session_name": "CONSOLATION",
+        "session_number": 9,
+        "session_name": "FEATURE",
         "series_key": "cushion_kings",
         "car_number": "062",
         "team_name": null,
         "multicar_team_name": "Mo Diggin Mafia",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-11-30T02:27:16.976Z",
+        "observed_at": "2026-11-30T02:40:52.384Z",
         "snapshot_sha256": [
-          "9f804ce0589416867ad0f6975ccc5b88f9e7c0f149b555058b917dd7a51c316a",
-          "bf3172e2246e60d7e6b7023c7461bbc7ec406b4641b2385ec0ae6bc7d010998e"
+          "5ec86b584aaa14ddc62af92ee75708d760c1723b0a3ebf7f9ee361adad471f1d",
+          "f6991a4c62378742ee7334b196b26719778c4de882945510768684cadf72a075"
         ]
       },
       "display_name": "Joey Brewer"
@@ -559,18 +559,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90478345,
-        "session_number": 7,
-        "session_name": "CONSOLATION",
+        "session_number": 9,
+        "session_name": "FEATURE",
         "series_key": "cushion_kings",
         "car_number": "11",
         "team_name": null,
         "multicar_team_name": "Mo Diggin Mafia",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-11-30T02:27:16.976Z",
+        "observed_at": "2026-11-30T02:40:52.384Z",
         "snapshot_sha256": [
-          "9f804ce0589416867ad0f6975ccc5b88f9e7c0f149b555058b917dd7a51c316a",
-          "bf3172e2246e60d7e6b7023c7461bbc7ec406b4641b2385ec0ae6bc7d010998e"
+          "5ec86b584aaa14ddc62af92ee75708d760c1723b0a3ebf7f9ee361adad471f1d",
+          "f6991a4c62378742ee7334b196b26719778c4de882945510768684cadf72a075"
         ]
       },
       "display_name": "Bryce Fries"
@@ -581,18 +581,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90478345,
-        "session_number": 7,
-        "session_name": "CONSOLATION",
+        "session_number": 9,
+        "session_name": "FEATURE",
         "series_key": "cushion_kings",
         "car_number": "88",
         "team_name": null,
         "multicar_team_name": "None",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-11-30T02:27:16.976Z",
+        "observed_at": "2026-11-30T02:49:07.926Z",
         "snapshot_sha256": [
-          "9f804ce0589416867ad0f6975ccc5b88f9e7c0f149b555058b917dd7a51c316a",
-          "bf3172e2246e60d7e6b7023c7461bbc7ec406b4641b2385ec0ae6bc7d010998e"
+          "bf66176af781ecde9d62e1a5c1be32384daa881ed3547aaf943890ec58790cf4",
+          "098180400c8e95272898a6dc61fdc43b6bccf592b023d9bd065794be630310ae"
         ]
       },
       "display_name": "Travis Mcdonald"
@@ -603,18 +603,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90478345,
-        "session_number": 7,
-        "session_name": "CONSOLATION",
+        "session_number": 9,
+        "session_name": "FEATURE",
         "series_key": "cushion_kings",
         "car_number": "429",
         "team_name": null,
         "multicar_team_name": "None",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-11-30T02:27:16.976Z",
+        "observed_at": "2026-11-30T02:40:52.384Z",
         "snapshot_sha256": [
-          "9f804ce0589416867ad0f6975ccc5b88f9e7c0f149b555058b917dd7a51c316a",
-          "bf3172e2246e60d7e6b7023c7461bbc7ec406b4641b2385ec0ae6bc7d010998e"
+          "5ec86b584aaa14ddc62af92ee75708d760c1723b0a3ebf7f9ee361adad471f1d",
+          "f6991a4c62378742ee7334b196b26719778c4de882945510768684cadf72a075"
         ]
       },
       "display_name": "Tim L Brown"
@@ -687,18 +687,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90478345,
-        "session_number": 7,
-        "session_name": "CONSOLATION",
+        "session_number": 9,
+        "session_name": "FEATURE",
         "series_key": "cushion_kings",
         "car_number": "75",
         "team_name": null,
         "multicar_team_name": "DWR (Dirt Warrior Racing)",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-11-30T02:27:16.976Z",
+        "observed_at": "2026-11-30T02:40:52.384Z",
         "snapshot_sha256": [
-          "9f804ce0589416867ad0f6975ccc5b88f9e7c0f149b555058b917dd7a51c316a",
-          "bf3172e2246e60d7e6b7023c7461bbc7ec406b4641b2385ec0ae6bc7d010998e"
+          "5ec86b584aaa14ddc62af92ee75708d760c1723b0a3ebf7f9ee361adad471f1d",
+          "f6991a4c62378742ee7334b196b26719778c4de882945510768684cadf72a075"
         ]
       },
       "display_name": "Kent McClain"
@@ -813,18 +813,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90478345,
-        "session_number": 7,
-        "session_name": "CONSOLATION",
+        "session_number": 9,
+        "session_name": "FEATURE",
         "series_key": "cushion_kings",
         "car_number": "7",
         "team_name": null,
         "multicar_team_name": "YotaOutlawz",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-11-30T02:27:16.976Z",
+        "observed_at": "2026-11-30T02:40:52.384Z",
         "snapshot_sha256": [
-          "9f804ce0589416867ad0f6975ccc5b88f9e7c0f149b555058b917dd7a51c316a",
-          "bf3172e2246e60d7e6b7023c7461bbc7ec406b4641b2385ec0ae6bc7d010998e"
+          "5ec86b584aaa14ddc62af92ee75708d760c1723b0a3ebf7f9ee361adad471f1d",
+          "f6991a4c62378742ee7334b196b26719778c4de882945510768684cadf72a075"
         ]
       },
       "display_name": "Brian Angell"
@@ -839,18 +839,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90478345,
-        "session_number": 7,
-        "session_name": "CONSOLATION",
+        "session_number": 9,
+        "session_name": "FEATURE",
         "series_key": "cushion_kings",
         "car_number": "79",
         "team_name": null,
         "multicar_team_name": "None",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-11-30T02:27:16.976Z",
+        "observed_at": "2026-11-30T02:40:52.384Z",
         "snapshot_sha256": [
-          "9f804ce0589416867ad0f6975ccc5b88f9e7c0f149b555058b917dd7a51c316a",
-          "bf3172e2246e60d7e6b7023c7461bbc7ec406b4641b2385ec0ae6bc7d010998e"
+          "5ec86b584aaa14ddc62af92ee75708d760c1723b0a3ebf7f9ee361adad471f1d",
+          "f6991a4c62378742ee7334b196b26719778c4de882945510768684cadf72a075"
         ]
       },
       "display_name": "Tina Davis"
