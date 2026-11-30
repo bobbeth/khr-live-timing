@@ -35,11 +35,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -51,13 +51,13 @@
       "url": "https://bobbeth.github.io/khr-live-timing/news/share/race/88962942/",
       "article": "https://bobbeth.github.io/khr-live-timing/news/#race/88962942",
       "headline": "Roberts Controls Eldora Opener as Angell and Mcdonald Storm onto Podium",
-      "description": "Cushion Kings Round 1 at Eldora Speedway. Feature winner: Josh Roberts3 #42. Josh Roberts3 leads 35 of 41 laps while two rivals climb eight positions apiece.",
-      "winner": "Josh Roberts3 #42",
-      "graphic_key": "1ef6edd749afa9469f65483637dbe8cfbd84fc213d599a103f7713b11c88d93c",
+      "description": "Cushion Kings Round 1 at Eldora Speedway. Feature winner: Josh Roberts #42. Josh Roberts3 leads 35 of 41 laps while two rivals climb eight positions apiece.",
+      "winner": "Josh Roberts #42",
+      "graphic_key": "90ecbf399e4c2f749ed2ca36c1b0ea8e5d874d3c5514dba3ac85a93bae2ee3c6",
       "page": "news/share/race/88962942/index.html",
-      "page_sha256": "5807ed4c84d41cac74b228990b143bb42d7516fc835b6ed71432a72a07ec3787",
+      "page_sha256": "5008f7b4330e75902d9c020b917a869abd9936a5e40efd3e44b0f287caa63e69",
       "image": "news/share/race/88962942/preview.png",
-      "image_sha256": "1d6d676bf2a32b5d5251da4a20dea3dd1d6349b74b6e75f26fc070c594332fe9",
+      "image_sha256": "59a80411a02c29b0f2254bdc3c55d67b6c8358150e655933c5a5a0553b8f1352",
       "sources": [
         {
           "path": "archive/index.json",
@@ -77,11 +77,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -119,11 +119,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -161,11 +161,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -203,11 +203,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -245,11 +245,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -287,11 +287,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -329,11 +329,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -371,11 +371,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -413,11 +413,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -455,11 +455,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -497,11 +497,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -539,11 +539,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -581,11 +581,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -623,11 +623,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -665,11 +665,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -707,11 +707,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -749,11 +749,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -791,11 +791,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -833,11 +833,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -875,11 +875,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -917,11 +917,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -959,11 +959,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -1001,11 +1001,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -1043,11 +1043,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -1085,11 +1085,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -1127,11 +1127,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -1169,11 +1169,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -1211,11 +1211,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -1253,11 +1253,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -1295,11 +1295,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -1337,11 +1337,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -1379,11 +1379,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -1421,11 +1421,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -1463,11 +1463,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -1505,11 +1505,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -1547,11 +1547,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -1589,11 +1589,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -1631,11 +1631,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -1673,11 +1673,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -1715,11 +1715,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -1757,11 +1757,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -1799,11 +1799,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
@@ -1841,11 +1841,11 @@
         },
         {
           "path": "news/data/driver-identities.json",
-          "sha256": "365c0e9fcc5686def106129bed60b023a1318115bae4ea3257ff239e31127eb7"
+          "sha256": "5addcdd09dabc6562aee2ad04f568419e7b96883caed00e92461639bd68b94cb"
         },
         {
           "path": "news/data/driver-profiles.json",
-          "sha256": "52ae954dfe1418ef5b0fc648d31fc9ad9c77441340fb93cd0761bfc7535156b2"
+          "sha256": "3c51de3a5ca7e6ebc2902fdc6a845f9ac95f2a5833debcec3726917f2edf0589"
         },
         {
           "path": "news/assets/editorial.js",
