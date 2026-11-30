@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import {driverAdmission} from './driver-admission.mjs';
 import {recoverSession} from './recover-session-fields.mjs';
 import {sessionCatalogue} from './session-evidence.mjs';
-import {nativeNonRaceSessions} from './native-session-evidence.mjs';
+import {nativeNonRaceSessions,parseNativeSessionInfo} from './native-session-evidence.mjs';
 import {finalFields,applyNativeFinal,loadNativeRecoveryPolicy,nativeRecoveryEligible} from './native-final-fields.mjs';
 const root=path.resolve(process.argv[2]);
 const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8').replace(/^\uFEFF/,''));
@@ -15,6 +15,8 @@ const stable=value=>Array.isArray(value)?value.map(stable):value&&typeof value==
 let input='';for await(const chunk of process.stdin)input+=chunk;
 const {history,source_event_count,source_catalogue_count,statistics:oracle,adapter_sha256,recovery:recoveryOptions={},driver_eligibility=null,driver_policy={}}=JSON.parse(input.replace(/^\uFEFF/,''));
 const nativeFinalPolicy=loadNativeRecoveryPolicy(path.join(root,'news/data/native-final-recovery.json'),recoveryOptions.native_final_ids);
+const supplementalSessionIds=nativeFinalPolicy.supplemental_session_subsession_ids??[];
+if(!Array.isArray(supplementalSessionIds)||supplementalSessionIds.some(id=>!Number.isSafeInteger(id)||id<=0))throw Error("Invalid supplemental native session recovery scope");
 const ctx={window:{}};vm.createContext(ctx);
 for(const name of ['intelligence-core','stats','venues'])vm.runInContext(fs.readFileSync(path.join(root,`news/assets/${name}.js`),'utf8'),ctx);
 const core=ctx.window.MMTVIntelligenceCore,legacy=ctx.window.createMMTVStats({displayName:n=>n,entries:()=>[],seasonName:e=>e.competition});
@@ -40,6 +42,49 @@ function touch(id,name){
  const d=drivers.get(String(id));if(!d.names.includes(name))d.names.push(name);return d;
 }
 function participant(d,event){let r=d.races.find(r=>r.entry.subsession_id===event.subsession_id);if(!r){r={entry:event,finish:null,start:null,laps:null,led:null,bestLap:null,gain:null,feature:false,points:0,savedPoints:0,provisionalPoints:0,scored:0,estimated:0,breakdown:[]};d.races.push(r);}return r;}
+function nativeSessionIdentities({id,num,rows,knownIds,captureRoot,captures}){
+ const targets=rows.filter(row=>!knownIds.get(String(row.number))&&names[normalize(row.name)]);
+ if(!targets.length)return new Map();
+ const officialFlag=value=>/^(1|true)$/i.test(String(value));
+ const witnesses=new Map(targets.map(row=>[row,new Map()]));
+ const prefix='session-evidence/'+id+'/';
+ for(const ref of captures){
+  if(!ref.file.startsWith(prefix)||Number(ref.sessionNum)<num)continue;
+  const file=path.resolve(captureRoot,ref.file),dir=path.resolve(captureRoot,prefix)+path.sep;
+  if(!file.startsWith(dir))throw Error('Unsafe native race identity evidence path');
+  const bytes=fs.readFileSync(file);
+  if(hash(bytes)!==ref.sha256.toLowerCase())throw Error('Native race identity capture checksum mismatch');
+  const frame=JSON.parse(bytes),native=frame.sessionEvidence?.nativeSessionInfo,identity=frame.broadcast?.nativeEventIdentity;
+  if(!native?.connected||!native.text||identity?.identityValid!==true||Number(identity.leagueID)!==10402||
+     Number(identity.subSessionID)!==id||frame.session?.isReplay===true||frame.session?.isAI===true||
+     frame.sessionEvidence?.fixture||frame.sessionEvidence?.testOnly)continue;
+  const nativeHash=hash(native.text);
+  if(nativeHash!==native.sha256.toLowerCase())throw Error('Native race identity document checksum mismatch');
+  const doc=parseNativeSessionInfo(native.text);
+  if(Number(doc.week.LeagueID)!==10402||Number(doc.week.SubSessionID)!==id||
+     /AI|Test|Replay/i.test(doc.week.EventType||'')||officialFlag(doc.week.IsAI)||officialFlag(doc.week.AIEnabled))continue;
+  const session=doc.sessions.find(item=>Number(item.SessionNum)===num&&Number(item.ResultsOfficial)===1&&/^race$/i.test(item.SessionType||''));
+  if(!session||session.rows.length!==rows.length)continue;
+  for(const row of targets){
+   const matching=session.rows.filter(item=>Number(item.CarIdx)===row.carIdx&&Number(item.Position)===row.position&&Number(item.LapsComplete)===row.lapsCompleted);
+   const d=doc.drivers.get(row.carIdx),driverId=Number(d?.UserID);
+   if(matching.length!==1||!d||String(d.CarNumber)!==String(row.number)||normalize(d.UserName)!==normalize(row.name)||
+      !Number.isSafeInteger(driverId)||driverId<=0||officialFlag(d.CarIsAI)||officialFlag(d.IsAI)||
+      officialFlag(d.CarIsPaceCar)||officialFlag(d.IsSpectator))continue;
+   witnesses.get(row).set(nativeHash,{driverId,capture:ref.sha256.toLowerCase()});
+  }
+ }
+ const found=new Map();
+ for(const [row,docs] of witnesses){
+  const observations=[...docs.values()],driverId=names[normalize(row.name)];
+  if(observations.length<2||observations.some(o=>o.driverId!==driverId)||sessionAdmission.blocked(driverId)||
+     [...knownIds.values()].includes(driverId))continue;
+  found.set(row,{driverId,proof:{source_kind:'session_specific_completed_native_identity',certainty:'native_supplied_session_results',
+   official:false,subsession_id:id,session_number:num,driver_id:driverId,car_number:String(row.number),
+   capture_sha256:observations.slice(0,2).map(o=>o.capture),native_session_info_sha256:[...docs.keys()].slice(0,2)}});
+ }
+ return found;
+}
 for(const race of history.races){
  const id=Number(race.subSessionID),published=entries.get(id);
  if(!published)continue; // The publisher writes the completed event/index first. Never leak unpublished events.
@@ -80,6 +125,8 @@ for(const race of history.races){
   if(!official&&(!raw.completedCandidate||!raw.structureValid||raw.resultsOfficial!==1))continue;
   const rows=raw.results||[];if(!rows.length)continue;seenSessions.add(num);
   const knownIds=new Map(rows.map(r=>[String(r.number),getId(r,false)]));
+  const recoveredIds=official||raw.evidenceSource||!supplementalSessionIds.includes(id)?new Map():nativeSessionIdentities({id,num,rows,knownIds,captureRoot,captures:catalogue.canonical.live.captures});
+  for(const [row,recovered] of recoveredIds)knownIds.set(String(row.number),recovered.driverId);
   const priorSession=priorRaces.find(r=>r.entry.subsession_id===id)?.sessions.find(s=>s.simsession_number===num);
   const priorSourceHashes=[...new Set((priorSession?.classification||[]).flatMap(r=>Object.values(r.field_provenance?.fields||{}).flatMap(p=>p.capture_sha256||[])))];
   const publishedRows=['feature','twin_feature_2'].includes(kind)?originalEvent.feature_results:(originalMeeting?.sessions?.find(s=>Number(s.simsession_number)===Number(num))?.classification||[]);
@@ -87,11 +134,16 @@ for(const race of history.races){
   if(recovery){event.recovery_audit.push(recovery.audit);sourceAudit.push({subsession_id:id,session_number:num,...recovery.audit,...recovery.details});}
   // Recovery scope is explicit policy; every selected race still needs exact native-source validation.
   const nativeManifest=path.join(captureRoot,'session-evidence',String(id),'index.json');
-  const nativeFinal=!official&&['feature','twin_feature_2'].includes(kind)&&nativeRecoveryEligible(entry,nativeFinalPolicy)&&fs.existsSync(nativeManifest)?finalFields({captureRoot,manifest:JSON.parse(fs.readFileSync(nativeManifest,'utf8')),id,sessionNumber:num,expectedRows:event.rows}):null;
+  const finalRace=['feature','twin_feature_2'].includes(kind);
+  const supplementalRows=supplementalSessionIds.includes(id)&&['twin_feature_1','consolation'].includes(kind)&&rows.every(row=>knownIds.get(String(row.number)))&&new Set(knownIds.values()).size===rows.length?
+   rows.map(row=>({driver_id:knownIds.get(String(row.number)),car_number:String(row.number),position:row.position,laps_completed:row.lapsCompleted})):null;
+  const exactRows=finalRace?event.rows:supplementalRows;
+  const nativeFinal=!official&&exactRows&&nativeRecoveryEligible(entry,nativeFinalPolicy)&&fs.existsSync(nativeManifest)?
+   finalFields({captureRoot,manifest:JSON.parse(fs.readFileSync(nativeManifest,'utf8')),id,sessionNumber:num,expectedRows:exactRows}):null;
   const source=raw.evidenceSource||{...publicSource(race,`session.${num}`),certainty:official?'official':'native_completed'};
   const session={simsession_number:num,name,kind,available:true,classification:[],source};
   for(const row of rows){
-   const driverId=getId(row,official);if(!driverId)continue;
+   const driverId=recoveredIds.get(row)?.driverId||getId(row,official);if(!driverId)continue;
    const name=official?row.display_name:row.name;
    const pos=official?Number(row.finish_position)+1:Number(row.position);
    const number=String(official?row.livery?.car_number:row.number);
@@ -101,6 +153,8 @@ for(const race of history.races){
    r.average_lap_seconds=official&&row.average_lap>0?row.average_lap/10000:null;
    r.reason_out=official?row.reason_out:row.reason;
    r.field_provenance={...source,fields:Object.fromEntries(Object.keys(r).filter(k=>r[k]!=null&&k!=='field_provenance').map(k=>[k,source]))};
+   const recoveredIdentity=recoveredIds.get(row);
+   if(recoveredIdentity)r.field_provenance.fields.driver_id={...recoveredIdentity.proof,field:'native.DriverInfo.Drivers.UserID'};
    if(official)for(const [field,proof] of Object.entries(r.field_provenance.fields)){r.field_provenance.fields[field]={...proof,session_number:num,driver_id:driverId,car_number:number,field:'official.session_results.results.'+({start_position:'starting_position + 1',positions_gained:'starting_position - finish_position',laps_completed:'laps_complete',laps_led:'laps_lead',best_lap_seconds:'best_lap_time / 10000',average_lap_seconds:'average_lap / 10000',driver:'display_name',position:'finish_position + 1'}[field]||field)};}
    if(r.qual_lap_seconds!==null)r.field_provenance.fields.qual_lap_seconds={...source,field:row.qual_lap_time>0?'official.session_results.results.qual_lap_time':'official.session_results.results.best_qual_lap_time',session_number:num,driver_id:driverId,car_number:number,unit:'seconds_from_iracing_10000ths'};
    if(raw.evidenceSource){

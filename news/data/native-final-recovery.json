@@ -3,5 +3,9 @@
   "enabled": true,
   "mode": "published_from_date",
   "competition": "Fall Fest 2026",
-  "from_event_date": "2026-11-23"
+  "from_event_date": "2026-11-23",
+  "supplemental_session_subsession_ids": [
+    90476121,
+    90478345
+  ]
 }
