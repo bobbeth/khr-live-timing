@@ -62,18 +62,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90642717,
-        "session_number": 1,
-        "session_name": "HEAT 1",
+        "session_number": 4,
+        "session_name": "B-MAIN",
         "series_key": "bomber_stocks",
         "car_number": "85",
         "team_name": null,
         "multicar_team_name": "Schmidt eSports",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-12-07T00:54:56.642Z",
+        "observed_at": "2026-12-07T01:02:52.195Z",
         "snapshot_sha256": [
-          "bc0e2f55448140ac389cb8f9295641408c28042484900af544880c5790b81704",
-          "81e245e9ebd8af37216bab461489e3d1eeaff96e6b32ffbb9333ee69e7fcc450"
+          "e2944fbe8067f97b1284360aa614d9c75d2cea659ee447aa732c0f487940a266",
+          "6db22adda8d7b0ef5b6ca0a233cbb3073636d03f3bd804d19d958da7265162de"
         ]
       },
       "display_name": "Craig Schmidt"
@@ -104,18 +104,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90642717,
-        "session_number": 1,
-        "session_name": "HEAT 1",
+        "session_number": 4,
+        "session_name": "B-MAIN",
         "series_key": "bomber_stocks",
         "car_number": "8",
         "team_name": null,
         "multicar_team_name": "YotaOutlawz",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-12-07T00:54:56.642Z",
+        "observed_at": "2026-12-07T01:02:52.195Z",
         "snapshot_sha256": [
-          "bc0e2f55448140ac389cb8f9295641408c28042484900af544880c5790b81704",
-          "81e245e9ebd8af37216bab461489e3d1eeaff96e6b32ffbb9333ee69e7fcc450"
+          "e2944fbe8067f97b1284360aa614d9c75d2cea659ee447aa732c0f487940a266",
+          "6db22adda8d7b0ef5b6ca0a233cbb3073636d03f3bd804d19d958da7265162de"
         ]
       },
       "display_name": "Brent  Vanderwood"
@@ -188,18 +188,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90642717,
-        "session_number": 1,
-        "session_name": "HEAT 1",
+        "session_number": 4,
+        "session_name": "B-MAIN",
         "series_key": "bomber_stocks",
         "car_number": "69",
         "team_name": null,
         "multicar_team_name": "Bottom Feeder Speed Co",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-12-07T00:54:56.642Z",
+        "observed_at": "2026-12-07T01:02:52.195Z",
         "snapshot_sha256": [
-          "bc0e2f55448140ac389cb8f9295641408c28042484900af544880c5790b81704",
-          "81e245e9ebd8af37216bab461489e3d1eeaff96e6b32ffbb9333ee69e7fcc450"
+          "e2944fbe8067f97b1284360aa614d9c75d2cea659ee447aa732c0f487940a266",
+          "6db22adda8d7b0ef5b6ca0a233cbb3073636d03f3bd804d19d958da7265162de"
         ]
       },
       "display_name": "Mikey Mixter"
@@ -210,18 +210,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90642717,
-        "session_number": 1,
-        "session_name": "HEAT 1",
+        "session_number": 4,
+        "session_name": "B-MAIN",
         "series_key": "bomber_stocks",
         "car_number": "91",
         "team_name": null,
         "multicar_team_name": "None",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-12-07T00:54:56.642Z",
+        "observed_at": "2026-12-07T01:02:52.195Z",
         "snapshot_sha256": [
-          "bc0e2f55448140ac389cb8f9295641408c28042484900af544880c5790b81704",
-          "81e245e9ebd8af37216bab461489e3d1eeaff96e6b32ffbb9333ee69e7fcc450"
+          "e2944fbe8067f97b1284360aa614d9c75d2cea659ee447aa732c0f487940a266",
+          "6db22adda8d7b0ef5b6ca0a233cbb3073636d03f3bd804d19d958da7265162de"
         ]
       },
       "display_name": "Tom Land"
@@ -279,18 +279,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90642717,
-        "session_number": 1,
-        "session_name": "HEAT 1",
+        "session_number": 4,
+        "session_name": "B-MAIN",
         "series_key": "bomber_stocks",
         "car_number": "92",
         "team_name": null,
         "multicar_team_name": "None",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-12-07T00:54:56.642Z",
+        "observed_at": "2026-12-07T01:02:52.195Z",
         "snapshot_sha256": [
-          "bc0e2f55448140ac389cb8f9295641408c28042484900af544880c5790b81704",
-          "81e245e9ebd8af37216bab461489e3d1eeaff96e6b32ffbb9333ee69e7fcc450"
+          "e2944fbe8067f97b1284360aa614d9c75d2cea659ee447aa732c0f487940a266",
+          "6db22adda8d7b0ef5b6ca0a233cbb3073636d03f3bd804d19d958da7265162de"
         ]
       },
       "display_name": "Wayne Bridges"
@@ -517,18 +517,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90642717,
-        "session_number": 1,
-        "session_name": "HEAT 1",
+        "session_number": 4,
+        "session_name": "B-MAIN",
         "series_key": "bomber_stocks",
         "car_number": "062",
         "team_name": null,
         "multicar_team_name": "Mo Diggin Mafia",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-12-07T00:54:56.642Z",
+        "observed_at": "2026-12-07T01:02:52.195Z",
         "snapshot_sha256": [
-          "bc0e2f55448140ac389cb8f9295641408c28042484900af544880c5790b81704",
-          "81e245e9ebd8af37216bab461489e3d1eeaff96e6b32ffbb9333ee69e7fcc450"
+          "e2944fbe8067f97b1284360aa614d9c75d2cea659ee447aa732c0f487940a266",
+          "6db22adda8d7b0ef5b6ca0a233cbb3073636d03f3bd804d19d958da7265162de"
         ]
       },
       "display_name": "Joey Brewer"
@@ -581,18 +581,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90642717,
-        "session_number": 1,
-        "session_name": "HEAT 1",
+        "session_number": 4,
+        "session_name": "B-MAIN",
         "series_key": "bomber_stocks",
         "car_number": "88",
         "team_name": null,
         "multicar_team_name": "None",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-12-07T00:54:56.642Z",
+        "observed_at": "2026-12-07T01:02:52.195Z",
         "snapshot_sha256": [
-          "bc0e2f55448140ac389cb8f9295641408c28042484900af544880c5790b81704",
-          "81e245e9ebd8af37216bab461489e3d1eeaff96e6b32ffbb9333ee69e7fcc450"
+          "e2944fbe8067f97b1284360aa614d9c75d2cea659ee447aa732c0f487940a266",
+          "6db22adda8d7b0ef5b6ca0a233cbb3073636d03f3bd804d19d958da7265162de"
         ]
       },
       "display_name": "Travis Mcdonald"
@@ -603,18 +603,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90642717,
-        "session_number": 1,
-        "session_name": "HEAT 1",
+        "session_number": 4,
+        "session_name": "B-MAIN",
         "series_key": "bomber_stocks",
         "car_number": "429",
         "team_name": null,
         "multicar_team_name": "None",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-12-07T00:54:56.642Z",
+        "observed_at": "2026-12-07T01:02:52.195Z",
         "snapshot_sha256": [
-          "bc0e2f55448140ac389cb8f9295641408c28042484900af544880c5790b81704",
-          "81e245e9ebd8af37216bab461489e3d1eeaff96e6b32ffbb9333ee69e7fcc450"
+          "e2944fbe8067f97b1284360aa614d9c75d2cea659ee447aa732c0f487940a266",
+          "6db22adda8d7b0ef5b6ca0a233cbb3073636d03f3bd804d19d958da7265162de"
         ]
       },
       "display_name": "Tim L Brown"
@@ -813,18 +813,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90642717,
-        "session_number": 1,
-        "session_name": "HEAT 1",
+        "session_number": 4,
+        "session_name": "B-MAIN",
         "series_key": "bomber_stocks",
         "car_number": "7",
         "team_name": null,
         "multicar_team_name": "YotaOutlawz",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-12-07T00:54:56.642Z",
+        "observed_at": "2026-12-07T01:02:52.195Z",
         "snapshot_sha256": [
-          "bc0e2f55448140ac389cb8f9295641408c28042484900af544880c5790b81704",
-          "81e245e9ebd8af37216bab461489e3d1eeaff96e6b32ffbb9333ee69e7fcc450"
+          "e2944fbe8067f97b1284360aa614d9c75d2cea659ee447aa732c0f487940a266",
+          "6db22adda8d7b0ef5b6ca0a233cbb3073636d03f3bd804d19d958da7265162de"
         ]
       },
       "display_name": "Brian Angell"
@@ -835,18 +835,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90642717,
-        "session_number": 1,
-        "session_name": "HEAT 1",
+        "session_number": 4,
+        "session_name": "B-MAIN",
         "series_key": "bomber_stocks",
         "car_number": "31",
         "team_name": null,
         "multicar_team_name": "None",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-12-07T00:54:56.642Z",
+        "observed_at": "2026-12-07T01:02:52.195Z",
         "snapshot_sha256": [
-          "bc0e2f55448140ac389cb8f9295641408c28042484900af544880c5790b81704",
-          "81e245e9ebd8af37216bab461489e3d1eeaff96e6b32ffbb9333ee69e7fcc450"
+          "e2944fbe8067f97b1284360aa614d9c75d2cea659ee447aa732c0f487940a266",
+          "6db22adda8d7b0ef5b6ca0a233cbb3073636d03f3bd804d19d958da7265162de"
         ]
       },
       "display_name": "Jordan Mackie"
@@ -857,18 +857,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90642717,
-        "session_number": 1,
-        "session_name": "HEAT 1",
+        "session_number": 4,
+        "session_name": "B-MAIN",
         "series_key": "bomber_stocks",
         "car_number": "79",
         "team_name": null,
         "multicar_team_name": "None",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-12-07T00:54:56.642Z",
+        "observed_at": "2026-12-07T01:02:52.195Z",
         "snapshot_sha256": [
-          "bc0e2f55448140ac389cb8f9295641408c28042484900af544880c5790b81704",
-          "81e245e9ebd8af37216bab461489e3d1eeaff96e6b32ffbb9333ee69e7fcc450"
+          "e2944fbe8067f97b1284360aa614d9c75d2cea659ee447aa732c0f487940a266",
+          "6db22adda8d7b0ef5b6ca0a233cbb3073636d03f3bd804d19d958da7265162de"
         ]
       },
       "display_name": "Tina Davis"
