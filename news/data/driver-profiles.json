@@ -104,18 +104,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90667448,
-        "session_number": 2,
-        "session_name": "HEAT 1",
+        "session_number": 5,
+        "session_name": "FEATURE",
         "series_key": "dirt_cheap_asphalt_fast",
         "car_number": "8",
         "team_name": null,
         "multicar_team_name": "YotaOutlawz",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-12-08T02:03:00.282Z",
+        "observed_at": "2026-12-08T02:39:06.484Z",
         "snapshot_sha256": [
-          "d3113030610b1464b90519a59c133d19b8fd356bf45fae08b08609172881a0f9",
-          "3a3cec8f98318cbc5494e3bb8cb1d3b97036ea1feb4bd6a69eddc4c7bacddd2b"
+          "853a11bf0976ead82501d69d41aca555f6bf69c8cca305b209bb4960e0d61d6f",
+          "4a95f40ba1d54f605e689ec97924b3396657b93a6da906c542919fc2bd014467"
         ]
       },
       "display_name": "Brent  Vanderwood"
@@ -188,18 +188,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90667448,
-        "session_number": 2,
-        "session_name": "HEAT 1",
+        "session_number": 5,
+        "session_name": "FEATURE",
         "series_key": "dirt_cheap_asphalt_fast",
         "car_number": "69",
         "team_name": null,
         "multicar_team_name": "Bottom Feeder Speed Co",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-12-08T02:03:00.282Z",
+        "observed_at": "2026-12-08T02:39:06.484Z",
         "snapshot_sha256": [
-          "d3113030610b1464b90519a59c133d19b8fd356bf45fae08b08609172881a0f9",
-          "3a3cec8f98318cbc5494e3bb8cb1d3b97036ea1feb4bd6a69eddc4c7bacddd2b"
+          "853a11bf0976ead82501d69d41aca555f6bf69c8cca305b209bb4960e0d61d6f",
+          "4a95f40ba1d54f605e689ec97924b3396657b93a6da906c542919fc2bd014467"
         ]
       },
       "display_name": "Mikey Mixter"
@@ -279,18 +279,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90667448,
-        "session_number": 2,
-        "session_name": "HEAT 1",
+        "session_number": 5,
+        "session_name": "FEATURE",
         "series_key": "dirt_cheap_asphalt_fast",
         "car_number": "92",
         "team_name": null,
         "multicar_team_name": "None",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-12-08T02:03:00.282Z",
+        "observed_at": "2026-12-08T02:39:06.484Z",
         "snapshot_sha256": [
-          "d3113030610b1464b90519a59c133d19b8fd356bf45fae08b08609172881a0f9",
-          "3a3cec8f98318cbc5494e3bb8cb1d3b97036ea1feb4bd6a69eddc4c7bacddd2b"
+          "853a11bf0976ead82501d69d41aca555f6bf69c8cca305b209bb4960e0d61d6f",
+          "4a95f40ba1d54f605e689ec97924b3396657b93a6da906c542919fc2bd014467"
         ]
       },
       "display_name": "Wayne Bridges"
@@ -325,18 +325,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90667448,
-        "session_number": 2,
-        "session_name": "HEAT 1",
+        "session_number": 5,
+        "session_name": "FEATURE",
         "series_key": "dirt_cheap_asphalt_fast",
         "car_number": "091",
         "team_name": null,
         "multicar_team_name": "None",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-12-08T02:03:00.282Z",
+        "observed_at": "2026-12-08T02:39:06.484Z",
         "snapshot_sha256": [
-          "d3113030610b1464b90519a59c133d19b8fd356bf45fae08b08609172881a0f9",
-          "3a3cec8f98318cbc5494e3bb8cb1d3b97036ea1feb4bd6a69eddc4c7bacddd2b"
+          "853a11bf0976ead82501d69d41aca555f6bf69c8cca305b209bb4960e0d61d6f",
+          "4a95f40ba1d54f605e689ec97924b3396657b93a6da906c542919fc2bd014467"
         ]
       },
       "display_name": "Mathew Land"
@@ -517,18 +517,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90667448,
-        "session_number": 2,
-        "session_name": "HEAT 1",
+        "session_number": 5,
+        "session_name": "FEATURE",
         "series_key": "dirt_cheap_asphalt_fast",
         "car_number": "062",
         "team_name": null,
         "multicar_team_name": "Mo Diggin Mafia",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-12-08T02:03:00.282Z",
+        "observed_at": "2026-12-08T02:39:06.484Z",
         "snapshot_sha256": [
-          "d3113030610b1464b90519a59c133d19b8fd356bf45fae08b08609172881a0f9",
-          "3a3cec8f98318cbc5494e3bb8cb1d3b97036ea1feb4bd6a69eddc4c7bacddd2b"
+          "853a11bf0976ead82501d69d41aca555f6bf69c8cca305b209bb4960e0d61d6f",
+          "4a95f40ba1d54f605e689ec97924b3396657b93a6da906c542919fc2bd014467"
         ]
       },
       "display_name": "Joey Brewer"
@@ -559,18 +559,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90667448,
-        "session_number": 2,
-        "session_name": "HEAT 1",
+        "session_number": 5,
+        "session_name": "FEATURE",
         "series_key": "dirt_cheap_asphalt_fast",
         "car_number": "11",
         "team_name": null,
         "multicar_team_name": "Mo Diggin Mafia",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-12-08T02:03:00.282Z",
+        "observed_at": "2026-12-08T02:39:06.484Z",
         "snapshot_sha256": [
-          "d3113030610b1464b90519a59c133d19b8fd356bf45fae08b08609172881a0f9",
-          "3a3cec8f98318cbc5494e3bb8cb1d3b97036ea1feb4bd6a69eddc4c7bacddd2b"
+          "853a11bf0976ead82501d69d41aca555f6bf69c8cca305b209bb4960e0d61d6f",
+          "4a95f40ba1d54f605e689ec97924b3396657b93a6da906c542919fc2bd014467"
         ]
       },
       "display_name": "Bryce Fries"
@@ -581,18 +581,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90667448,
-        "session_number": 2,
-        "session_name": "HEAT 1",
+        "session_number": 5,
+        "session_name": "FEATURE",
         "series_key": "dirt_cheap_asphalt_fast",
         "car_number": "88",
         "team_name": null,
         "multicar_team_name": "None",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-12-08T02:03:00.282Z",
+        "observed_at": "2026-12-08T02:39:06.484Z",
         "snapshot_sha256": [
-          "d3113030610b1464b90519a59c133d19b8fd356bf45fae08b08609172881a0f9",
-          "3a3cec8f98318cbc5494e3bb8cb1d3b97036ea1feb4bd6a69eddc4c7bacddd2b"
+          "853a11bf0976ead82501d69d41aca555f6bf69c8cca305b209bb4960e0d61d6f",
+          "4a95f40ba1d54f605e689ec97924b3396657b93a6da906c542919fc2bd014467"
         ]
       },
       "display_name": "Travis Mcdonald"
@@ -603,18 +603,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90667448,
-        "session_number": 2,
-        "session_name": "HEAT 1",
+        "session_number": 5,
+        "session_name": "FEATURE",
         "series_key": "dirt_cheap_asphalt_fast",
         "car_number": "429",
         "team_name": null,
         "multicar_team_name": "None",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-12-08T02:03:00.282Z",
+        "observed_at": "2026-12-08T02:39:06.484Z",
         "snapshot_sha256": [
-          "d3113030610b1464b90519a59c133d19b8fd356bf45fae08b08609172881a0f9",
-          "3a3cec8f98318cbc5494e3bb8cb1d3b97036ea1feb4bd6a69eddc4c7bacddd2b"
+          "853a11bf0976ead82501d69d41aca555f6bf69c8cca305b209bb4960e0d61d6f",
+          "4a95f40ba1d54f605e689ec97924b3396657b93a6da906c542919fc2bd014467"
         ]
       },
       "display_name": "Tim L Brown"
@@ -813,18 +813,18 @@
       "latest_observation": {
         "league_id": 10402,
         "subsession_id": 90667448,
-        "session_number": 2,
-        "session_name": "HEAT 1",
+        "session_number": 5,
+        "session_name": "FEATURE",
         "series_key": "dirt_cheap_asphalt_fast",
         "car_number": "7",
         "team_name": null,
         "multicar_team_name": "YotaOutlawz",
         "source": "SDK session observation",
         "participation": "observed_only",
-        "observed_at": "2026-12-08T02:03:00.282Z",
+        "observed_at": "2026-12-08T02:39:06.484Z",
         "snapshot_sha256": [
-          "d3113030610b1464b90519a59c133d19b8fd356bf45fae08b08609172881a0f9",
-          "3a3cec8f98318cbc5494e3bb8cb1d3b97036ea1feb4bd6a69eddc4c7bacddd2b"
+          "853a11bf0976ead82501d69d41aca555f6bf69c8cca305b209bb4960e0d61d6f",
+          "4a95f40ba1d54f605e689ec97924b3396657b93a6da906c542919fc2bd014467"
         ]
       },
       "display_name": "Brian Angell"
